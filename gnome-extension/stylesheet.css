@@ -1,0 +1,10 @@
+/* Heartbeat extension stylesheet */
+
+.heartbeats-label {
+    font-weight: bold;
+    margin-left: 2px;
+}
+
+.heartbeats-icon {
+    color: #e01b24;
+}

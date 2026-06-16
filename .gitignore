@@ -1,0 +1,8 @@
+*.zip
+gnome-extension/hr_ble_helper.py
+__pycache__/
+*.pyc
+settings.json
+.venv/
+venv/
+.claude.history

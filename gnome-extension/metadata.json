@@ -1,0 +1,7 @@
+{
+    "uuid": "bluetooth-heartbeats@heartbeats.local",
+    "name": "Bluetooth Heartbeats",
+    "description": "Display real-time heart rate from a BLE heart rate monitor in the GNOME status bar.\n\nFeatures:\n- Device scanning and selection\n- Auto-connect when a single device is found\n- Auto-scan on startup\n- Saved device persistence\n\nRequires: python3 and bleak (pip install bleak)",
+    "shell-version": ["46", "47", "48", "49"],
+    "url": "https://github.com/276562578/bluetooth-heartbeats"
+}
